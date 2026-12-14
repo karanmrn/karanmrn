@@ -61,4 +61,4 @@ Since 7 December 2025: 5,149 commits, 3,596 pull requests, 40 reviews and 640 is
 
 ## Elsewhere
 
-[X @karansznx](https://x.com/karansznx) · [LinkedIn](https://linkedin.com/in/karanmanoharan23)
+[Website](https://karanszn.com) · [X @karansznx](https://x.com/karansznx) · [LinkedIn](https://linkedin.com/in/karanmanoharan23)
