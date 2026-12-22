@@ -6,7 +6,15 @@ Senior AI engineer and founder of [Pubmaxxing](https://pubmaxxing.com), based in
 
 ## What I am building
 
-**[Pubmaxxing](https://pubmaxxing.com)** maps what a pint costs across London. Find pubs near you, compare listed pint prices, plan a crawl on a 3-D map and share it with friends. Pub Pal helps you decide where to go, and Rounds keeps track of whose round it is.
+**[Pubmaxxing](https://pubmaxxing.com)** maps what a drink costs in London and across the UK. Find pubs near you, compare listed prices, plan a crawl on a 3-D map and share it with friends. Pub Pal helps you decide where to go, and Rounds keeps track of whose round it is.
+
+New in December 2026:
+
+- **UK prices:** more than 579,000 listed drink prices, from pints and wine to tea and coffee.
+- **Happy hours:** find deals by area and time, and save the one you want.
+- **Claude and ChatGPT:** [connect Pubmaxxing](https://pubmaxxing.com/connect) and ask for the cheapest Guinness near a station, or a crawl on a budget.
+- **Works without signal:** save a short list of pubs to your phone before you go out.
+- **Compare a round:** price the same round at two pubs on one street and share the result.
 
 ### Recent projects
 
@@ -19,14 +27,14 @@ Senior AI engineer and founder of [Pubmaxxing](https://pubmaxxing.com), based in
 
 ### Tools for AI coding agents
 
-- [kstack](https://github.com/karanmrn/kstack) is a lean, curated agent skills pack. It brings together skills from Addy Osmani, pstack, tstack, Matt Pocock and Kun Chen, plus my own workflow skills such as [hill-climb](https://github.com/karanmrn/kstack/tree/master/skills/hill-climb). See the [optional skills](https://github.com/karanmrn/kstack/blob/master/INSTALL.md#optional-skills). kstack code and docs are MIT licensed, and third-party skills keep their own licences.
+- [kstack](https://github.com/karanmrn/kstack) is a lean, curated agent skills pack. It brings together skills from Addy Osmani, pstack, tstack, [rstack](https://github.com/michaelshimeles/rstack), Matt Pocock and Kun Chen, plus my own workflow skills such as [hill-climb](https://github.com/karanmrn/kstack/tree/master/skills/hill-climb). See the [optional skills](https://github.com/karanmrn/kstack/blob/master/INSTALL.md#optional-skills). kstack code and docs are MIT licensed, and third-party skills keep their own licences.
 - [Mac Studio setup](https://github.com/karanmrn/mac-studio-setup) sets up a Mac in one command: terminal, agents, Firstmate, runners and dotfiles.
 - [Mac terminal and agent setup](https://github.com/karanmrn/karan-herdr-shortcut-setup) brings together WezTerm, Ghostty, herdr, starship and agent configuration. See the [layout preview](https://github.com/karanmrn/karan-herdr-shortcut-setup/blob/main/docs/setup-layout.png) and the [install with an agent](https://github.com/karanmrn/karan-herdr-shortcut-setup/blob/main/INSTALL-WITH-AN-AGENT.md) guide. Both setup repos install the shared agent guides described below, so every Mac starts with the same rules.
-- [Firstmate fork](https://github.com/karanmrn/firstmate) is my fork of the agent crew orchestration project. It runs my fleet every day.
+- [Firstmate fork](https://github.com/karanmrn/firstmate) is my fork of the agent crew orchestration project, kept in step with upstream. It ran my fleet until December 2026.
 
 ## How I work with agents
 
-I run a crew of coding agents (Claude Code, Codex, Grok, opencode, Hermes and others) across several Macs, supervised by Firstmate. Every agent reads the same three short guides at the start of a session:
+I run a crew of coding agents (Claude Code, Codex, Grok, opencode, Hermes and others) across several Macs. I now run the daily work from T3 Code, after months of supervising the crew with Firstmate. Every agent reads the same three short guides at the start of a session:
 
 - **SOUL.md** says who the agent is: an engineer who owns outcomes, proves every claim and never merges, deploys or migrates without my word.
 - **VOICE.md** says how to talk to me: outcome first, plain British English, short sentences, full links.
@@ -59,16 +67,16 @@ The green grid under this README is GitHub's own record of the days I was active
 <!-- generated:activity:start -->
 | What | Number |
 | --- | ---: |
-| Contributions since 7 December 2025 | 9,676 |
-| Active days since 7 December 2025 | 189 of 370 |
-| Current streak | 163 days |
-| Longest streak | 163 days |
-| Active days since 2017 | 286 |
-| Contributions since 2017 | 10,035 |
+| Contributions since 21 December 2025 | 12,627 |
+| Active days since 21 December 2025 | 200 of 367 |
+| Current streak | 174 days |
+| Longest streak | 174 days |
+| Active days since 2017 | 297 |
+| Contributions since 2017 | 12,986 |
 
-Since 7 December 2025: 5,149 commits, 3,596 pull requests, 40 reviews and 640 issues.
+Since 21 December 2025: 6,381 commits, 4,859 pull requests, 40 reviews and 820 issues.
 
-<sub>Updated 11 December 2026 (UTC) from the GitHub GraphQL API. A streak is a run of days with at least one public contribution. The total above the graph can differ slightly from this table.</sub>
+<sub>Updated 22 December 2026 (UTC) from the GitHub GraphQL API. A streak is a run of days with at least one public contribution. The total above the graph can differ slightly from this table.</sub>
 <!-- generated:activity:end -->
 
 ## Elsewhere
