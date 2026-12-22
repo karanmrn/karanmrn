@@ -30,7 +30,7 @@ New in December 2026:
 - [kstack](https://github.com/karanmrn/kstack) is a lean, curated agent skills pack. It brings together skills from Addy Osmani, pstack, tstack, [rstack](https://github.com/michaelshimeles/rstack), Matt Pocock and Kun Chen, plus my own workflow skills such as [hill-climb](https://github.com/karanmrn/kstack/tree/master/skills/hill-climb). See the [optional skills](https://github.com/karanmrn/kstack/blob/master/INSTALL.md#optional-skills). kstack code and docs are MIT licensed, and third-party skills keep their own licences.
 - [Mac Studio setup](https://github.com/karanmrn/mac-studio-setup) sets up a Mac in one command: terminal, agents, Firstmate, runners and dotfiles.
 - [Mac terminal and agent setup](https://github.com/karanmrn/karan-herdr-shortcut-setup) brings together WezTerm, Ghostty, herdr, starship and agent configuration. See the [layout preview](https://github.com/karanmrn/karan-herdr-shortcut-setup/blob/main/docs/setup-layout.png) and the [install with an agent](https://github.com/karanmrn/karan-herdr-shortcut-setup/blob/main/INSTALL-WITH-AN-AGENT.md) guide. Both setup repos install the shared agent guides described below, so every Mac starts with the same rules.
-- [Firstmate fork](https://github.com/karanmrn/firstmate) is my fork of the agent crew orchestration project, kept in step with upstream. It ran my fleet until December 2026.
+- [Firstmate fork](https://github.com/karanmrn/firstmate) is my fork of the agent crew orchestration project. It ran my fleet until December 2026.
 
 ## How I work with agents
 
